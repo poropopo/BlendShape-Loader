@@ -2,7 +2,7 @@
 
 Unity から出力した BlendShape データを Blender に適用するアドオンです。
 
-## 📋 機能
+## 機能
 
 - **JSONファイル読み込み**: Unity から出力した JSON ファイルを読み込み
 - **クリップボード読み込み**: Unity から直接コピーした JSON データを読み込み
@@ -10,7 +10,7 @@ Unity から出力した BlendShape データを Blender に適用するアド�
 - **再読み込み機能**: 最後に読み込んだファイルを再度適用
 - **シェイプキーリセット**: 選択したメッシュのシェイプキーを 0 にリセット
 
-## 🔧 インストール方法
+## インストール方法
 
 ### 方法1: ファイルからインストール（推奨）
 
@@ -29,7 +29,7 @@ Unity から出力した BlendShape データを Blender に適用するアド�
 2. Blender を再起動
 3. `Edit` → `Preferences` → `Add-ons` で "BlendShape Loader" を有効化
 
-## 📖 使用方法
+## 使用方法
 
 1. **Unity でブレンドシェイプ値を JSON で出力**
 2. **Blender でメッシュをインポート**
@@ -49,13 +49,13 @@ Unity から出力した BlendShape データを Blender に適用するアド�
 ### リセット
 - `Reset Shape Keys` ボタンで選択メッシュのシェイプキーを 0 にリセット
 
-## ⚙️ 動作環境
+## 動作環境
 
 - **Blender**: 2.80 以降
 - **Python**: Blender 内蔵版
 - **対応OS**: Windows, macOS, Linux
 
-## 📝 JSON データ形式
+## JSON データ形式
 
 Unity から出力される JSON は以下の形式に対応：
 
@@ -77,27 +77,6 @@ Unity から出力される JSON は以下の形式に対応：
 }
 ```
 
-## 🐛 トラブルシューティング
-
-### よくある問題
-
-1. **"Please select mesh objects" エラー**
-   - アウトライナーでメッシュオブジェクトを選択してください
-
-2. **"Shape key not found" メッセージ**
-   - Unity と Blender でシェイプキー名が一致しているか確認
-
-3. **"Object not found" メッセージ**
-   - オブジェクト名が Unity と Blender で一致しているか確認
-
-### デバッグ情報
-
-アドオンの動作詳細は Blender のコンソール（`Window` → `Toggle System Console`）で確認できます。
-
-## 📄 ライセンス
+## ライセンス
 
 MIT License
-
-## 🤝 サポート
-
-問題や要望がある場合は、開発者にお問い合わせください。
