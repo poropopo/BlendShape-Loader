@@ -17,12 +17,12 @@ Unity から出力した BlendShape データを Blender に適用するアド�
 1. Blender を起動
 2. `Edit` → `Preferences` → `Add-ons` を開く
 3. `Install...` ボタンをクリック
-4. BlendShape-Lloader.pyファイルを選択
+4. `BlendShape-Loader.py`ファイルを選択
 5. アドオンリストで "BlendShape Loader" を有効化
 
 ### 方法2: 手動インストール
 
-1. `blender-plugin.py` ファイルを Blender のアドオンフォルダにコピー
+1. `BlendShape-Loader.py` ファイルを Blender のアドオンフォルダにコピー
    - Windows: `%APPDATA%\Blender Foundation\Blender\[version]\scripts\addons\`
    - macOS: `~/Library/Application Support/Blender/[version]/scripts/addons/`
    - Linux: `~/.config/blender/[version]/scripts/addons/`
